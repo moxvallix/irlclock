@@ -1,0 +1,6 @@
+{
+  "parent": "irlclock:item/clock/base",
+  "textures": {
+    "layer0": "minecraft:item/clock_32"
+  }
+}

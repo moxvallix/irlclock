@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "min_format": [46, 0],
+    "max_format": [999, 0],
+    "pack_format": 46,
+    "supported_formats": {
+        "min_inclusive": 46,
+        "max_inclusive": 999
+    },
+    "description": "IRL Clock - See IRL time on an in game clock! | By Moxvallix and Looshable"
+  }
+}
